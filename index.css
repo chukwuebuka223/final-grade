@@ -1,0 +1,15 @@
+.student {
+    margin-left: 30%;
+    background-color: brown;
+    margin-right: 30%;
+    
+}
+.score {
+    padding-left: 15%;
+}
+body {
+    background-color: antiquewhite;
+}
+button {
+    margin-left: 15%;
+}
